@@ -1,0 +1,27 @@
+# SwiftPM & 构建产物
+.build/
+.swiftpm/
+build/
+DerivedData/
+*.app/
+*.dSYM/
+
+# Xcode & IDE
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcuserstate
+.vscode/
+.idea/
+
+# macOS 系统文件
+.DS_Store
+._*
+
+# 本地配置与敏感凭证（严禁提交）
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.mobileprovision
+config.json
